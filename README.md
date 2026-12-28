@@ -1,6 +1,6 @@
 # Java Array Practice
 
-33 Java exercises grouped by the technique used in each solution. Follow the folders in order or jump straight to [Two Pointers](06_Two_Pointers/).
+Java exercises grouped by the technique used in each solution. Follow the folders in order or jump straight to [Two Pointers](06_Two_Pointers/).
 
 ## Run an exercise
 
@@ -11,6 +11,10 @@ java 06_Two_Pointers/ReverseAnArray.java
 ```
 
 Each file keeps its original class name and uses the default package.
+
+## Add a question
+
+Open a topic folder and create a Java file with a unique class name, such as `MaxSumOfKElements.java`. Put the question, sample input and expected output in a comment at the top. Keep the public class name identical to the filename without the extension. No index update is required.
 
 ## Practice index
 
@@ -101,3 +105,26 @@ Check whether adjacent values increase by one before extending a run.
 
 - Compare [moving zeroes to the end](05_Nested_Loops/MoveZeroesToTheEnd.java) with [moving them to the front](06_Two_Pointers/MoveZeroesToTheFront.java). How many times can each element move?
 - Try the [pair sum exercise](05_Nested_Loops/PrintPairWhoseSumIsTarget.java) on sorted input. When the sum is too small, which pointer should move?
+
+## More practice folders
+
+| Folder | When to use it |
+| --- | --- |
+| [11_Sliding_Window](11_Sliding_Window/) | Maintain a contiguous range by adding incoming elements and removing outgoing ones. |
+| [12_Prefix_Sum](12_Prefix_Sum/) | Store cumulative totals to answer range queries or compare two prefixes. |
+| [13_Hashing](13_Hashing/) | Use a HashMap or HashSet to look up values, counts or earlier indices. |
+| [14_Binary_Search](14_Binary_Search/) | Halve the search space using sorted data or a monotonic condition. |
+| [15_Kadanes_Algorithm](15_Kadanes_Algorithm/) | Track the best sum ending at each position and the best sum seen so far. |
+| [16_Matrix_Problems](16_Matrix_Problems/) | Work with rows, columns, diagonals and boundaries in two-dimensional arrays. |
+| [17_Mixed_Assessment](17_Mixed_Assessment/) | Use this folder for timed sets where the technique is deliberately hidden. |
+| [18_Rotation_and_Rearrangement](18_Rotation_and_Rearrangement/) | Reorder elements by shifting, rotating or following index cycles. |
+| [19_Partitioning](19_Partitioning/) | Group values in place around a pivot or condition. |
+| [20_Cyclic_Sort](20_Cyclic_Sort/) | Place values at their corresponding indices when values lie in a known range. |
+| [21_Difference_Array](21_Difference_Array/) | Record changes at range boundaries and reconstruct the final values with a running sum. |
+| [22_Intervals](22_Intervals/) | Sort ranges and track endpoints to merge overlaps or find gaps. |
+| [23_Monotonic_Stack](23_Monotonic_Stack/) | Keep candidate indices in order to find the next or previous greater or smaller value. |
+| [24_Heap_and_Top_K](24_Heap_and_Top_K/) | Use a PriorityQueue to retain the best k candidates while scanning. |
+| [25_Bit_Manipulation](25_Bit_Manipulation/) | Use XOR, masks and bit counts to solve array problems. |
+| [26_Greedy](26_Greedy/) | Choose a local action and justify why it preserves an optimal solution. |
+| [27_Dynamic_Programming](27_Dynamic_Programming/) | Reuse solutions to smaller array problems by storing states. |
+| [28_Backtracking](28_Backtracking/) | Build subsets or permutations one choice at a time and undo each choice. |
