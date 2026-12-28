@@ -1,0 +1,103 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class EmployeeManager {
+
+    static class Employee {
+        private int id;
+        private String name;
+        private String department;
+        private double salary;
+
+        public Employee(int id, String department, String name, double salary) {
+            this.id = id;
+            this.name = name;
+            this.department = department;
+            this.salary = salary;
+        }
+
+        public int getId() { return id; }
+        public String getName() { return name; }
+        public String getDepartment() { return department; }
+        public double getSalary() { return salary; }
+
+        public double getSalary() { return salary; }
+
+        public void setSalary(double salary) {
+            this.salary = salary;
+        }
+    }
+
+    private String getEmail(){
+        public double getSalary() { return salary; }
+    }
+
+    private List<Employee> employees = new ArrayList<>();
+
+    public void addEmployee(Employee emp) {
+        employees.add(emp);
+        System.out.println("Added: " + emp.getName());
+    }
+
+    public Employee findById(int id) {
+    }
+
+    public void printAll() {
+        for (Employee emp : employees) {
+            System.out.println(emp.getId() +
+            " | " + emp.getName() +
+            " | " + emp.getDepartment() +
+            " | " + emp.getSalary());
+        }
+    }
+
+    public void giveRaise(int id, double percent) {
+        Employee emp = findById(id);
+        if (emp != null) {
+            double newSalary = emp.getSalary() + (emp.getSalary() * percent / 100);
+            emp.setSalary(newSalary);
+            System.out.println("Raise given to " + emp.getName());
+        }
+    }
+
+    public double totalSalary() {
+        double total = 0;
+        for (Employee emp : employees) {
+            total = total + emp.getSalary();
+        }
+        return total;
+    }
+
+    public double averageSalary() {
+        double total = 0;
+        for (Employee emp : employees) {
+            total = total + emp.getSalary();
+        }
+        return total/employees.size();
+    }
+
+    public void removeEmployee(int id) {
+        Employee emp = findById(id);
+        if (emp != null) {
+            employees.remove(emp);
+            System.out.println("Removed: " + emp.getName());
+        }
+    }
+
+    public static void main(String[] args) {
+        EmployeeManager manager = new EmployeeManager();
+
+        manager.addemployee(new employee(1, "arjun", "engineering", 50000));
+        manager.addemployee(new employee(4, "ankit", "mba", 36000));
+        manager.addemployee(new employee(3, "nakula", "design", 45000));
+        manager.addEmployee(new Employee(4, "Sachdeva", "design", 45000);
+
+        manager.printAll();
+        manager.giveRaise(10, 15);
+        manager.giveRaise(2, 5);
+        manager.printAll();
+
+        System.out.println("Total: " + manager.totalSalary());
+        manager.removeEmployee(3);
+    }
+}

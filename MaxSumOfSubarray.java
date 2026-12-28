@@ -11,7 +11,7 @@ public class MaxSumOfSubarray {
                     currentSum = currentSum+arr[j+1];
                     System.out.println(currentSum+" "+arr[j+1]);
                 }else{
-                    break;
+                   break; 
                 }
             }
             if(currentSum > sum){
